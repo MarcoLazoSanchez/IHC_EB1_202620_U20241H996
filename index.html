@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricardo Palma Contigo - Versión 3</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <a class="skip-link" href="#pantalla1">Saltar al contenido</a>
+    <header class="header">
+        <div class="brand">
+            <h2>RP Contigo</h2>
+            <span>Clínica Ricardo Palma · Experiencia digital de salud</span>
+        </div>
+        <nav class="nav" aria-label="Navegación entre interfaces">
+            <a href="#pantalla1" data-screen="1">1. Móvil</a><a href="#pantalla2" data-screen="2">2. Poca experiencia digital</a><a href="#pantalla3" data-screen="3">3. Privacidad</a>
+            <a href="#paleta" data-screen="paleta">Paleta</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>Ricardo Palma Contigo</h1>
+            <p>Prototipo funcional de tres interfaces, una por segmento del público objetivo. Usa el menú superior para navegar entre ellas.
+            Las tarjetas marcadas con <span class="ai-tag">IA</span> son <strong>simulaciones</strong> de la funcionalidad de inteligencia artificial.</p>
+        </div>
+    </main>
+
+    <!--Pantalla 1: Usuario móvil en desplazamiento-->
+    <section class="screen-section" id="pantalla1" data-index="1">
+        <div class="section-title">
+            <h2>Pantalla 1</h2>
+            <p>Segmento del público objetivo: <strong>Usuario móvil en desplazamiento</strong></p>
+        </div>
+        <div class="screen-layout">
+            <div class="phone">
+                <div class="phone-screen">
+                    <div class="app-bar"><button class="back-btn" data-action="prev" aria-label="Volver a la pantalla anterior">←</button><div class="app-title"><h2>Reservar</h2><span>Sedes cerca de ti</span></div><div class="app-actions"><button class="icon-btn" data-action="help" aria-label="?">?</button></div></div><div class="map" role="img" aria-label="Mapa: Sede San Isidro · 1.2 km · 12 min"><span class="pin"></span><p>Sede San Isidro · 1.2 km · 12 min</p></div><aside class="ai-card" aria-live="polite"><div class="ai-head"><span class="ai-tag">IA</span><h4>Sugerencia para tu ruta</h4><small class="ai-sim">Simulación</small><button class="ai-close" aria-label="Cerrar asistente">✕</button></div><p class="ai-text" data-text="Sales del trabajo a las 6 pm. La sede San Isidro está en tu camino y tiene cita a las 6:40 pm.">Sales del trabajo a las 6 pm. La sede San Isidro está en tu camino y tiene cita a las 6:40 pm.</p><div class="btn-row"><button class="primary-btn small" data-action="reserve">Reservar 6:40</button><button class="outline-btn small" data-action="reserve">Otra sede</button></div></aside><div class="chips"><button class="chip active">6:40 pm</button><button class="chip">7:00 pm</button><button class="chip">7:20 pm</button><button class="chip">7:40 pm</button></div><div class="btn-row"><button class="primary-btn" data-action="reserve">Confirmar horario</button></div>
+                </div>
+                
+                <nav class="bottom-nav" aria-label="Menú de la app"><button class="" data-action="info"><span class="dot"></span>Inicio</button><button class="active" data-action="info"><span class="dot"></span>Reservar</button><button class="" data-action="info"><span class="dot"></span>Mis citas</button><button class="" data-action="info"><span class="dot"></span>Perfil</button></nav>
+            </div>
+            <div class="notes">
+                <article class="note-card">
+                    <div class="icon-box">UX</div>
+                    <h3>Distribución y jerarquía</h3>
+                    <p>Mapa arriba con la sede más cercana, la sugerencia de la IA al centro, los horarios deslizables y el botón de confirmar en la zona del pulgar.</p>
+                </article>
+                <article class="note-card">
+                    <div class="icon-box">IHC</div>
+                    <h3>Principios aplicados</h3>
+                    <p>Organización por ubicación (LATCH), zona de alcance del pulgar, correspondencia natural (deslizar horarios), contraste para exteriores.</p>
+                </article>
+                <article class="note-card ia-note">
+                    <div class="icon-box">IA</div>
+                    <h3>Funcionalidad de IA (simulada)</h3>
+                    <p>Asistente con IA que usa la ubicación (con permiso) y la hora para sugerir la sede y el horario más convenientes en su ruta.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!--Pantalla 2: Usuario con poca experiencia digital-->
+    <section class="screen-section" id="pantalla2" data-index="2">
+        <div class="section-title">
+            <h2>Pantalla 2</h2>
+            <p>Segmento del público objetivo: <strong>Usuario con poca experiencia digital</strong></p>
+        </div>
+        <div class="screen-layout">
+            <div class="phone">
+                <div class="phone-screen">
+                    <div class="app-bar"><button class="back-btn" data-action="prev" aria-label="Volver a la pantalla anterior">←</button><div class="app-title"><h2>Mis datos</h2><span>Modo asistido</span></div><div class="app-actions"><button class="icon-btn" data-action="fontup" aria-label="A+">A+</button></div></div><div class="steps"><p>Paso 2 de 4: tus datos</p><div class="progress" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"><div class="progress-fill" style="width:50%"></div></div></div><div class="field"><label for="in1248">Número de DNI (8 números)</label><input id="in1248" type="text" placeholder="45879632" data-len="8" inputmode="numeric"><small class="field-error hidden"></small></div><div class="field error"><label for="in662">Celular</label><input id="in662" type="text" placeholder="Ej.: 987 654 321" data-len="9" inputmode="numeric"><small class="field-error">⚠ Faltan números. Debe tener 9 dígitos.</small></div><aside class="ai-card" aria-live="polite"><div class="ai-head"><span class="ai-tag">IA</span><h4>¿Te ayudo?</h4><small class="ai-sim">Simulación</small><button class="ai-close" aria-label="Cerrar asistente">✕</button></div><p class="ai-text" data-text="Veo que te detuviste aquí. Puedo explicarte este paso o llamarte para completarlo juntos.">Veo que te detuviste aquí. Puedo explicarte este paso o llamarte para completarlo juntos.</p><div class="btn-row"><button class="primary-btn small" data-action="explain">Explícame</button><button class="outline-btn small" data-action="advisor">Llámame</button></div></aside><div class="btn-row"><button class="outline-btn" data-action="back">Anterior</button><button class="primary-btn" data-action="next">Siguiente</button></div>
+                </div>
+                
+                
+            </div>
+            <div class="notes">
+                <article class="note-card">
+                    <div class="icon-box">UX</div>
+                    <h3>Distribución y jerarquía</h3>
+                    <p>Barra de progreso arriba, solo 2 campos por pantalla, el mensaje de error junto al campo y los botones &quot;Anterior&quot; y &quot;Siguiente&quot; abajo.</p>
+                </article>
+                <article class="note-card">
+                    <div class="icon-box">IHC</div>
+                    <h3>Principios aplicados</h3>
+                    <p>Orientación del usuario (Paso 2 de 4), restricciones (el DNI solo acepta 8 dígitos), retroalimentación clara, dar control (decide si quiere ayuda).</p>
+                </article>
+                <article class="note-card ia-note">
+                    <div class="icon-box">IA</div>
+                    <h3>Funcionalidad de IA (simulada)</h3>
+                    <p>Asistente IA que detecta cuando el usuario se queda detenido y le ofrece una explicación o una llamada (interfaz emergente proactiva).</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!--Pantalla 3: Usuario preocupado por su privacidad-->
+    <section class="screen-section" id="pantalla3" data-index="3">
+        <div class="section-title">
+            <h2>Pantalla 3</h2>
+            <p>Segmento del público objetivo: <strong>Usuario preocupado por su privacidad</strong></p>
+        </div>
+        <div class="screen-layout">
+            <div class="phone">
+                <div class="phone-screen">
+                    <div class="app-bar"><button class="back-btn" data-action="prev" aria-label="Volver a la pantalla anterior">←</button><div class="app-title"><h2>Bóveda de salud</h2><span>Tus datos están protegidos</span></div><div class="app-actions"><button class="icon-btn" data-action="help" aria-label="?">?</button></div></div><p class="screen-text">Decide quién puede ver tu información:</p><label class="toggle"><span>Mi médico tratante</span><input type="checkbox" checked data-feature=""><span class="slider"></span></label><label class="toggle"><span>Familiar: Rosa (hija)</span><input type="checkbox" checked data-feature=""><span class="slider"></span></label><label class="toggle"><span>Aseguradora</span><input type="checkbox"  data-feature=""><span class="slider"></span></label><ul class="info-list"><li><strong>Dr. Salas vio tus resultados</strong><span>Hoy 10:20</span></li><li><strong>Rosa vio tu cita</strong><span>Ayer</span></li></ul><aside class="ai-card" aria-live="polite"><div class="ai-head"><span class="ai-tag">IA</span><h4>Alerta de seguridad</h4><small class="ai-sim">Simulación</small><button class="ai-close" aria-label="Cerrar asistente">✕</button></div><p class="ai-text" data-text="Detectamos un ingreso desde un celular nuevo. ¿Fuiste tú?">Detectamos un ingreso desde un celular nuevo. ¿Fuiste tú?</p><div class="btn-row"><button class="primary-btn small" data-action="okaccess">Sí, fui yo</button><button class="outline-btn small" data-action="block">No, bloquear</button></div></aside>
+                </div>
+                
+                <nav class="bottom-nav" aria-label="Menú de la app"><button class="" data-action="info"><span class="dot"></span>Inicio</button><button class="" data-action="info"><span class="dot"></span>Reservar</button><button class="" data-action="info"><span class="dot"></span>Mis citas</button><button class="active" data-action="info"><span class="dot"></span>Perfil</button></nav>
+            </div>
+            <div class="notes">
+                <article class="note-card">
+                    <div class="icon-box">UX</div>
+                    <h3>Distribución y jerarquía</h3>
+                    <p>Título con candado arriba, los interruptores de permisos al centro, el historial de accesos debajo y la alerta de seguridad destacada.</p>
+                </article>
+                <article class="note-card">
+                    <div class="icon-box">IHC</div>
+                    <h3>Principios aplicados</h3>
+                    <p>Modelo conceptual (&quot;Bóveda de salud&quot;), correspondencia natural (interruptores encendido/apagado), dar control al usuario, consistencia (el candado siempre significa protegido).</p>
+                </article>
+                <article class="note-card ia-note">
+                    <div class="icon-box">IA</div>
+                    <h3>Funcionalidad de IA (simulada)</h3>
+                    <p>La IA detecta accesos inusuales y alerta al usuario para que confirme o bloquee, lo que refuerza la confianza (hallazgo 12).</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!--Sección Paleta-->
+    <section class="section paleta" id="paleta">
+        <div class="section-title">
+            <h2>Paleta de colores 60-30-10</h2>
+            <p>Colores aplicados de forma consistente en las tres interfaces</p>
+        </div>
+        <div class="cards">
+            <article class="swatch">
+                <div class="swatch-color" style="background-color:#FAF8F3"></div>
+                <h3>60 % · Blanco hueso</h3>
+                <p>Fondo cálido y suave que reduce el brillo al usar el celular en la calle y transmite calma.</p>
+            </article>
+            <article class="swatch">
+                <div class="swatch-color" style="background-color:#1B4F5C"></div>
+                <h3>30 % · Azul petróleo</h3>
+                <p>Encabezado, botones y sección de privacidad. Transmite seguridad y protección, clave para quien teme compartir sus datos (hallazgo 12).</p>
+            </article>
+            <article class="swatch">
+                <div class="swatch-color" style="background-color:#FFC845"></div>
+                <h3>10 % · Amarillo ámbar</h3>
+                <p>Avisos, asistente IA y progreso. Destaca lo importante y se ve bien incluso bajo el sol.</p>
+            </article>
+        </div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <footer class="footer">
+        <p>Copyright &copy; 2026 - Ricardo Palma Contigo · IHC y Tecnologías Móviles</p>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
